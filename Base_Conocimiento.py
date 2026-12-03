@@ -1,7 +1,4 @@
-# ==============================================================================
 # BASE DE CONOCIMIENTO: SISTEMA EXPERTO DE PRIMEROS AUXILIOS
-# ==============================================================================
-
 # 1. DICCIONARIO MAESTRO DE HECHOS (Entradas, Diagnósticos, Pasos y Reglas de Oro)
 HECHOS = {
     # Hechos de Entrada
@@ -20,7 +17,6 @@ HECHOS = {
     "Dolor_Oseo_Agudo": "Presenta dolor intenso en el hueso al tocar o intentar mover",
     "Incapacidad_Funcional": "La persona no puede mover o apoyar la extremidad lesionada",
     "Compromiso_neurovascular": "Presenta piel fría, azulada/pálida o pérdida de sensibilidad",
-
     # Hechos de Conclusión
     "Escena_Sin_Riesgo": "No se detectan heridos. Escena segura, finaliza la evaluación.",
     "Urgencia_Hospitalaria": "¡ATENCIÓN CRÍTICA! Llamar inmediatamente al 911 o trasladar al hospital.",
@@ -86,7 +82,7 @@ REGLAS_PRODUCCION = [
     # R2: Alarma por pérdida de conocimiento
     {
         "id": "R2",
-        "condiciones": {"Existen_Heridos": True, "Perdida_Consciencia": True},
+        "condiciones": {"Existen_Heridos": True, "Perdida_Conciencia": True},
         "conclusiones": ["Urgencia_Hospitalaria"]
     },
 
