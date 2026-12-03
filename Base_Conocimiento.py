@@ -7,7 +7,7 @@ HECHOS = {
     # Hechos de Entrada
     "Existen_Heridos": "¿Existen personas heridas o lesionadas en el lugar del accidente?",
     "Persona_Respirando": "¿La persona accidentada está respirando normalmente?",
-    "Perdida_Consciencia": "La persona perdió el conocimiento o se encuentra desorientada",
+    "Perdida_Conciencia": "La persona perdió el conocimiento o se encuentra desorientada",
     "Quemadura": "La lesión fue causada por calor / fuego / agua caliente / vapor",
     "Corte": "La lesión es una herida abierta con sangrado activo / corte",
     "Traumatismo": "La lesión fue por caída, golpe fuerte o posible fractura",
