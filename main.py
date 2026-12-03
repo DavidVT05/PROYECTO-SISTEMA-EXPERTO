@@ -34,7 +34,7 @@ def recolectar_hechos():
     memoria["Existen_Heridos"] = preguntar_booleano("Existen_Heridos")
 
     # Selección por índice booleano: False -> tupla vacía (), True -> signos vitales
-    preguntas_vitales = ((), ("Persona_Respirando", "Perdida_Consciencia"))[memoria["Existen_Heridos"]]
+    preguntas_vitales = ((), ("Persona_Respirando", "Perdida_Conciencia"))[memoria["Existen_Heridos"]]
     for hecho_vital in preguntas_vitales:
         memoria[hecho_vital] = preguntar_booleano(hecho_vital)
 
